@@ -5,6 +5,9 @@ int main()
     /* code */
     printf("Hello World");
     return 0;
+    /* code */
+    printf("How's your day been?");
+    return 0;
 }
 
 
