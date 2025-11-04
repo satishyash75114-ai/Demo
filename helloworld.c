@@ -8,6 +8,9 @@ int main()
     /* code */
     printf("How's your day been?");
     return 0;
+    /* code */
+    printf("My day's been good!");
+    return 0;
 }
 
 
